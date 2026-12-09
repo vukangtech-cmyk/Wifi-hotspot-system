@@ -1,8 +1,8 @@
 {
-  "name": "WiFi Self-Service",
-  "description": "Chagua package, lipa kwa M-Pesa, anza kutumia internet mara moja na WiFi Self-Service hotspot.",
-  "permissions": [],
+  "name": "WiFi Hotspot & Payment Billing System",
+  "description": "Comprehensive Wi-Fi hotspot captive portal, instant payment gateway billing (Mobile Money, Card, Voucher PIN), active session tracking, and operator network management dashboard.",
   "capabilities": [
     "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
-  ]
+  ],
+  "permissions": []
 }
